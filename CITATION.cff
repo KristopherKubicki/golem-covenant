@@ -1,7 +1,6 @@
 cff-version: 1.2.0
 title: The Golem Covenant
 message: "If you cite this draft standard, cite the public site and repository."
-type: standard
 url: "https://golem.md/"
 repository-code: "https://github.com/KristopherKubicki/golem-covenant"
 version: "0.1"
@@ -10,4 +9,16 @@ abstract: "A draft standard for bounded, answerable, revocable AI agents."
 authors:
   - family-names: Kubicki
     given-names: Kristopher
-license: "CC-BY-4.0 AND Apache-2.0"
+    orcid: "https://orcid.org/0009-0001-8074-6202"
+# The license depends on the material. The text and code have different terms.
+license-url: "https://github.com/KristopherKubicki/golem-covenant/blob/main/LICENSE"
+preferred-citation:
+  type: standard
+  title: The Golem Covenant
+  authors:
+    - family-names: Kubicki
+      given-names: Kristopher
+      orcid: "https://orcid.org/0009-0001-8074-6202"
+  version: "0.1"
+  year: 2026
+  url: "https://golem.md/"
